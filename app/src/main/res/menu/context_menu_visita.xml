@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_registrar_salida"
+        android:title="@string/menu_registrar_salida" />
+
+    <item
+        android:id="@+id/menu_compartir"
+        android:title="@string/menu_compartir" />
+
+    <item
+        android:id="@+id/menu_eliminar"
+        android:title="@string/menu_eliminar" />
+
+</menu>

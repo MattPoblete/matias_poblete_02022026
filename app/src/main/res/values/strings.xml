@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">Mi Administración</string>
+    <string name="title_registrar_visita">Registrar Visita</string>
+
+    <!-- MainActivity -->
+    <string name="lista_vacia">No hay visitas registradas</string>
+    <string name="fab_descripcion">Agregar visita</string>
+
+    <!-- Formulario -->
+    <string name="label_rut">RUT del visitante</string>
+    <string name="label_nombre">Nombre</string>
+    <string name="label_apellido">Apellido</string>
+    <string name="label_departamento">Departamento destino</string>
+    <string name="hint_rut">Ej: 12.345.678-9</string>
+    <string name="hint_nombre">Ingrese nombre</string>
+    <string name="hint_apellido">Ingrese apellido</string>
+    <string name="hint_departamento">Ej: 301, Casa 5</string>
+    <string name="btn_registrar">Registrar Visita</string>
+
+    <!-- Validaciones -->
+    <string name="error_rut_vacio">Debe ingresar el RUT</string>
+    <string name="error_nombre_vacio">Debe ingresar el nombre</string>
+    <string name="error_apellido_vacio">Debe ingresar el apellido</string>
+    <string name="error_departamento_vacio">Debe ingresar el departamento</string>
+
+    <!-- Dialogo confirmacion -->
+    <string name="dialog_titulo_confirmar">Confirmar registro</string>
+    <string name="dialog_mensaje_confirmar">¿Desea registrar la siguiente visita?\n\nRUT: %1$s\nNombre: %2$s %3$s\nDepartamento: %4$s</string>
+    <string name="dialog_confirmar">Confirmar</string>
+    <string name="dialog_cancelar">Cancelar</string>
+
+    <!-- Mensajes -->
+    <string name="msg_visita_registrada">Visita registrada exitosamente</string>
+    <string name="msg_error_registro">Error al registrar la visita</string>
+    <string name="msg_salida_registrada">Salida registrada exitosamente</string>
+    <string name="msg_visita_eliminada">Visita eliminada</string>
+    <string name="msg_error_eliminar">Error al eliminar la visita</string>
+    <string name="msg_ya_tiene_salida">Esta visita ya tiene registrada su salida</string>
+
+    <!-- Menu contextual -->
+    <string name="menu_registrar_salida">Registrar salida</string>
+    <string name="menu_compartir">Compartir</string>
+    <string name="menu_eliminar">Eliminar</string>
+
+    <!-- Dialogo eliminacion -->
+    <string name="dialog_titulo_eliminar">Eliminar visita</string>
+    <string name="dialog_mensaje_eliminar">¿Está seguro de que desea eliminar esta visita?</string>
+    <string name="dialog_eliminar">Eliminar</string>
+
+    <!-- Item visita -->
+    <string name="estado_ingreso">Ingreso: %1$s</string>
+    <string name="estado_en_edificio">En edificio</string>
+    <string name="estado_salida">Salida: %1$s</string>
+
+    <!-- Compartir -->
+    <string name="compartir_titulo">Compartir datos de visita</string>
+    <string name="compartir_texto">Visita registrada:\nRUT: %1$s\nNombre: %2$s %3$s\nDepartamento: %4$s\nIngreso: %5$s\nEstado: %6$s</string>
+</resources>
